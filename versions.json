@@ -1,0 +1,8 @@
+{
+  "systemVersion": "1.0.0",
+  "released": "2026-11-26T11:31:17Z",
+  "components": {
+    "backend": "v0.30",
+    "frontend": "v0.11"
+  }
+}
